@@ -5,15 +5,11 @@ import scheduleimg from "./schedule-gen.png";
 import breaktime from "./BreakTime.png";
 import allSkii from "./Allskii.png";
 import wahidLogo from "./Wahid-logo.png";
-import compLogo from "./comp-logo.png";
-import study from "./studying.png";
 import ContactInfo from './ContactInfo';
-import Contact from './Contact';
 
 function NewHome() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState('hero');
   const sidebarRef = useRef(null);
 
   const toggleSidebar = () => {

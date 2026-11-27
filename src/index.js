@@ -1,10 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
-import Home from "./Home";
 import reportWebVitals from './reportWebVitals';
-import Contact from './Contact';
 import NewHome from './NewHome';
 import { trackVisit } from './trackVisit';
 
