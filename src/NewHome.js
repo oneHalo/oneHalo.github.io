@@ -1,4 +1,4 @@
-import React , {useState}from 'react';
+import React from 'react';
 import ReactDOM from 'react-dom';
 import './NewHome.css';
 import {Analytics} from '@vercel/analytics/react';
@@ -8,13 +8,7 @@ import allSkii from  "./Allskii.png";
 import wahidLogo from "./Wahid-logo.png";
 import compLogo from "./comp-logo.png";
 import study from "./studying.png";
-import ContactInfo from './ContactInfo';
-import Contact from './Contact';
 function NewHome() {
-    const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-
-    const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
-    
     function goGit(){
 
     }
@@ -27,8 +21,6 @@ function NewHome() {
           {/* <a href="/services">Services</a>
           <a href="/about">About</a> */}
           {/* <a href="/contact">Contact</a> */}
-          <button className="talk-button" onClick={toggleSidebar} >CONTACT</button>
-          
         </nav>
       </header>
       <main className="App-main">
@@ -116,10 +108,6 @@ function NewHome() {
         
     </div>
       </section>
-      <div className={`sidebar ${isSidebarOpen ? 'open' : ''}`}>
-        <ContactInfo />
-        <button className="close-button" onClick={toggleSidebar}>Close</button>
-      </div>
       <footer>This page is created and maintained by: Wahid H. Aminullah using Node.js, GitHub and Vercel </footer>
             <Analytics/>
     </div>

@@ -36,15 +36,6 @@ html, body{
     color: #000;
   }
   
-  .talk-button {
-    padding: 10px 20px;
-    background-color: #ee6043;
-    color: #fff;
-    border: none;
-    cursor: pointer;
-    border-radius: 10%;
-  }
-  
   .App-main {
     padding: 50px;
     background-color: #fff7f6;
@@ -149,46 +140,7 @@ html, body{
       flex-direction: column;
     }
 }
-.sidebar {
-    position: fixed;
-    top: 0;
-    right: -100%; /* Start hidden off-screen */
-    width: 300px; /* Adjust as needed */
-    height: 100%;
-    background-color: #fff;
-    box-shadow: -2px 0 5px rgba(0,0,0,0.5);
-    transition: right 0.5s ease; /* Smooth transition for sliding in/out */
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-    box-sizing: border-box;
-    justify-content: space-between;
-  }
-  
-  .sidebar.open {
-    right: 0; /* Slide in */
-  }
-  .sidebar .contact-info > *:first-child {
-    margin-top: 20px; /* Adjust this value to bring the text down */
-  }
-  .after-main {
-    text-align: center; /* Center "Happy Coding" text */
-    width: 100%;
-    padding: 20px 0; /* Add some padding around the text */
-    box-sizing: border-box;
-    margin-top: auto; /* This will ensure it sticks to the bottom */
-  }
-  .close-button {
-    padding: 10px 20px;
-    background-color: #ee6043; /* Or any other color you prefer */
-    color: #fff;
-    border: none;
-    cursor: pointer;
-    align-self: flex-start;
-    margin-top: auto; /* Position the button at the bottom of the sidebar */
-    border-radius: 10%;
-  }
-  footer{
+footer{
     font-size: smaller;
     font-weight: bolder;
   }
